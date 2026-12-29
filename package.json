@@ -1,0 +1,33 @@
+{
+  "name": "metalate-mcp",
+  "version": "1.1.0",
+  "description": "Zero-dependency MCP server for Metalate (metalate.com) \u2014 query 1,084+ specialty metal salts & coordination complexes by CAS, SKU, element, NMR/TGA key data, monographs, and quote builder.",
+  "type": "module",
+  "bin": {
+    "metalate-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "chemistry",
+    "organometallics",
+    "catalysts",
+    "metal-salts",
+    "cas",
+    "smiles",
+    "metalate"
+  ],
+  "homepage": "https://metalate.com",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chemdad403-ctrl/metalate-open-catalog.git"
+  }
+}
