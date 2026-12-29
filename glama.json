@@ -1,0 +1,9 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "chemdad403-ctrl"
+  ],
+  "name": "metalate-mcp",
+  "description": "Search 1,084 specialty metal salts, Buchwald Pd G4 precatalysts, ALD/CVD precursors, battery electrolyte salts, Ir/Pt OLED/photoredox complexes, and metalloporphyrins by CAS, element, formula, or application via the live Metalate API.",
+  "homepage": "https://metalate.com"
+}
