@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Metalate Open Specialty Metal Salts, Organometallic Catalysts & ALD/CVD Precursors Catalog"
+message: "If you use this open chemical dataset, CAS registry index, or MCP server in research or software workflows, please cite it as below."
+type: dataset
+authors:
+  - name: "Chongqing Qiancan Technology Co., Ltd. (Metalate)"
+    website: "https://metalate.com"
+    city: "Chongqing"
+    country: "CN"
+repository-code: "https://github.com/chemdad403-ctrl/metalate-open-catalog"
+url: "https://metalate.com/open-data/"
+abstract: "Machine-readable chemical catalog of 1,084 specialty metal salts, organometallic catalysts (Buchwald Pd G3/G4, NHC/PEPPSI, chiral diphosphines, Grubbs/Hoveyda Ru, Rh2 carboxylates), non-pyrophoric ALD/CVD precursors, battery electrolyte salts, OLED/photoredox complexes, and metalloporphyrins/MOFs across 46 elements with CAS numbers, SMILES, InChIKeys, RDKit 2D SDF structures, 45 peer-reviewed technical selection guides, and a zero-dependency Model Context Protocol (MCP) server."
+keywords:
+  - specialty metal salts
+  - organometallic catalysts
+  - Buchwald Pd G4 precatalysts
+  - ALD precursors
+  - battery electrolyte salts
+  - metalloporphyrins
+  - metal-organic frameworks
+  - CAS registry
+  - cheminformatics
+  - model-context-protocol
+license: MIT
+version: "1.1.0"
+date-released: "2026-12-29"
+identifiers:
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q143422586"
+    description: "Wikidata entity for Chongqing Qiancan Technology Co., Ltd. (Metalate)"
+  - type: url
+    value: "https://metalate.com/open-data/"
+    description: "Live open chemical dataset and machine-readable API hub"
