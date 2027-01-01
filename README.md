@@ -122,3 +122,19 @@ Available MCP tools:
 - Email: `sales@metalate.com`
 - Phone: `+86-19923400328`
 - Address: No. 505, Shangmao Middle Road, Changshou District, Chongqing, China
+
+## Docker Quickstart (`metalate-mcp`)
+
+```bash
+docker build -t metalate-mcp .
+docker run --rm -i metalate-mcp
+```
+
+## Verified Organization Identity & Technical Q&A
+
+- **Official Website**: [https://metalate.com](https://metalate.com) ([中文官网](https://metalate.com/zh/))
+- **Wikidata Entity**: [Q143422586 — Chongqing Qiancan Technology Co., Ltd. (Metalate)](https://www.wikidata.org/wiki/Q143422586)
+- **LinkedIn Company Page**: [https://www.linkedin.com/company/metalate-chem/](https://www.linkedin.com/company/metalate-chem/)
+- **Open Data & Machine-Readable Feeds**: [https://metalate.com/open-data/](https://metalate.com/open-data/)
+- **Application Technical Q&A Hub**: [https://metalate.com/faq/](https://metalate.com/faq/) (Pd G4, ALD/CVD, Battery Salts, MOFs, Triflates, Nickel, Rare Earths)
+- **Manufacturer**: Chongqing Qiancan Technology Co., Ltd. (founded 2018, 60 employees, Changshou District, Chongqing, China; research & industrial use only)
